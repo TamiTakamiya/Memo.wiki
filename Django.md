@@ -4,4 +4,4 @@
 ### manage.py
 - `python3 manage.py startapp my_app`
 - `python3 manage.py runserver`
-- `python3 manager.py 
+- `python3 manager.py`
