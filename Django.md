@@ -16,3 +16,17 @@
 - `python3 manage.py startapp my_app`
 - `python3 manage.py runserver`
 - `python3 manager.py`
+
+### Extensions
+- [djangorestframework](https://pypi.org/project/djangorestframework/)
+- [django-debug-toolbar](https://pypi.org/project/django-debug-toolbar/)
+- [django-storages](https://pypi.org/project/django-storages/)
+- [django-cors-headers](https://pypi.org/project/django-cors-headers/)
+- [django-filter](https://pypi.org/project/django-filter/)
+- [django-extensions](https://pypi.org/project/django-extensions/)
+- [django-environ](https://pypi.org/project/django-environ/)
+- [pytest-django](https://pypi.org/project/pytest-django/)
+
+## Links
+- [akiyoko blog (Japanese)](https://akiyoko.hatenablog.jp/)
+
