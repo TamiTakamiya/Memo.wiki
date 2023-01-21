@@ -19,6 +19,7 @@
 
 ### Views
 - [DetailView](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-display/#detailview) (django.views.generic)
+- [FormView](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#formview) (django.views.generic.edit)
 - [ListView](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-display/#listview) (django.views.generic)
 - [TemplateView](https://docs.djangoproject.com/en/4.1/ref/class-based-views/base/#templateview) (django.views.generic.base)
 - [View](https://docs.djangoproject.com/en/4.1/ref/class-based-views/base/#view) (django.views)
