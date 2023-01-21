@@ -18,8 +18,9 @@
 - `python3 manager.py`
 
 ### Views
-- View (django.views)
-- TemplateView (django.views.generic.base)
+- [View](https://docs.djangoproject.com/en/4.1/ref/class-based-views/base/#view) (django.views)
+- [ListView](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-display/#listview) (django.views.generic)
+- [TemplateView](https://docs.djangoproject.com/en/4.1/ref/class-based-views/base/#templateview) (django.views.generic.base)
 
 ### Extensions
 - [djangorestframework](https://pypi.org/project/djangorestframework/)
