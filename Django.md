@@ -33,6 +33,8 @@
 - [django-environ](https://pypi.org/project/django-environ/)
 - [pytest-django](https://pypi.org/project/pytest-django/)
 
+- [django-prometheus](https://pypi.org/project/django-prometheus/)
+
 ## Links
 - [akiyoko blog (Japanese)](https://akiyoko.hatenablog.jp/)
 
