@@ -18,6 +18,7 @@
 - `python3 manager.py`
 
 ### Views
+- [CreateView](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#createview) (django.views.generic.edit)
 - [DetailView](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-display/#detailview) (django.views.generic)
 - [FormView](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#formview) (django.views.generic.edit)
 - [ListView](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-display/#listview) (django.views.generic)
