@@ -17,6 +17,10 @@
 - `python3 manage.py runserver`
 - `python3 manager.py`
 
+### Views
+- View (django.views)
+- TemplateView (django.views.generic.base)
+
 ### Extensions
 - [djangorestframework](https://pypi.org/project/djangorestframework/)
 - [django-debug-toolbar](https://pypi.org/project/django-debug-toolbar/)
