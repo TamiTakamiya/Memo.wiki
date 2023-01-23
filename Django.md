@@ -38,6 +38,10 @@
 
 - [django-prometheus](https://pypi.org/project/django-prometheus/)
 
+## venv
+
+- `python3 -m venv django_my_site`
+
 ## Links
 - [akiyoko blog (Japanese)](https://akiyoko.hatenablog.jp/)
 
