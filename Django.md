@@ -40,6 +40,7 @@
 
 ## venv
 
+- [Creating Virtual Environments](https://docs.python.org/3/library/venv.html#creating-virtual-environments)
 - `python3 -m venv django_my_site`
 - `python3 -m pip freeze > requirements.txt`
 
