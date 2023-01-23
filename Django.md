@@ -35,7 +35,6 @@
 - [django-extensions](https://pypi.org/project/django-extensions/)
 - [django-environ](https://pypi.org/project/django-environ/)
 - [pytest-django](https://pypi.org/project/pytest-django/)
-
 - [django-prometheus](https://pypi.org/project/django-prometheus/)
 
 ## venv
