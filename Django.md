@@ -16,6 +16,7 @@
 - `python3 manage.py startapp my_app`
 - `python3 manage.py runserver`
 - `python3 manage.py createsuperuser`
+- `python3 manage.py collectstatic`
 
 ### Views
 - [CreateView](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#createview) (django.views.generic.edit)
