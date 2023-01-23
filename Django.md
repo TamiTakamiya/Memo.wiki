@@ -41,6 +41,7 @@
 ## venv
 
 - `python3 -m venv django_my_site`
+- `python3 -m pip freeze > requirements.txt`
 
 ## Links
 - [akiyoko blog (Japanese)](https://akiyoko.hatenablog.jp/)
