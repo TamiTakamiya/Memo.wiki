@@ -44,6 +44,10 @@
 - `python3 -m venv django_my_site`
 - `python3 -m pip freeze > requirements.txt`
 
+## Database
+
+- [Databases - Django 4.1 Documentation](https://docs.djangoproject.com/en/4.1/ref/databases/)
+
 ## Links
 - [akiyoko blog (Japanese)](https://akiyoko.hatenablog.jp/)
 
